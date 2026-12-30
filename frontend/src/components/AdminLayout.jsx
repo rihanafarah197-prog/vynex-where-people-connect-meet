@@ -18,9 +18,7 @@ import {
 } from './Icons.jsx';
 
 const ADMIN_NAV = [
-  { to: '/admin', end: true, label: 'Overview', Icon: HomeIcon },
-  { to: '/admin/organizations', label: 'Organizations', Icon: ShieldCheckIcon },
-  { to: '/admin/employees', label: 'Employees', Icon: UsersIcon },
+  { to: '/admin', end: true, label: 'Overview', Icon: HomeIcon },  { to: '/admin/employees', label: 'Employees', Icon: UsersIcon },
   { to: '/admin/roles', label: 'Roles & permissions', Icon: ShieldCheckIcon },
   { to: '/admin/teams', label: 'Teams & channels', Icon: UsersIcon, badgeKey: 'ownerless' },
   { to: '/admin/meetings', label: 'Meetings', Icon: VideoIcon, badgeKey: 'live' },
